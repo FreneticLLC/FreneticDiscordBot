@@ -537,7 +537,7 @@ namespace FreneticDiscordBot
                 MessageCacheSize = 8,
                 AlwaysDownloadUsers = true,
             };
-            config.GatewayIntents |= GatewayIntents.MessageContent | GatewayIntents.GuildMembers;
+            config.GatewayIntents |= GatewayIntents.GuildMembers; // | GatewayIntents.MessageContent;
             client = new DiscordSocketClient(config);
             FDSSection bouncerSection = ConfigFile.GetSection("bouncer");
             if (bouncerSection is not null)
